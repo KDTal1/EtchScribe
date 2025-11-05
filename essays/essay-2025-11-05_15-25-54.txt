@@ -1,0 +1,12 @@
+ESSAY
+2025-11-05_15-25-54
+
+====================
+
+Hello, this is an example essay written for the application. It shows how the application interacts with the user, with the feeling of reward.
+The application was made due to a simple idea of adding a reward system to what a writer can do to its ideal fruition. Yes, you can, and you are freely allowed to make more prompts. These prompts are made as standard, to not lose track. You wouldn't want to keep writing out what your day has been everyday, no?
+You can also change the points you get for every time you finish the essay/writing.
+The default points were made as 5 points, to keep it assurable to the writer that they are made to write about as long as they can to reach about 10 minutes.
+Or, you can set your work to the "zen mode" made for those who are demotivated to write as of the moment. It gives 30 points.
+For every 3 words you finish, it is considered as 1 second. It multiplies based on the selected difficulty. So, if you wrote 30 words, you get 10 seconds, multiplied by 30 points, you get 300 seconds, or in this case, about 5 minutes.
+I challenge you, can you write something in the Challenging difficulty that can reach you about 10 minutes of breaktime? Have fun :)
